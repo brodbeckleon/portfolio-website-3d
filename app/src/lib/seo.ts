@@ -8,14 +8,14 @@
 export const SITE_URL = 'https://brodbeck-leon-shinichi.vercel.app';
 
 /** The full name, as the wordmark shows it. */
-export const PERSON_NAME = "Léon Shin'ichi Brodbeck";
+export const PERSON_NAME = 'Léon Brodbeck';
 
 /** Profiles that are the same person, so Google can tie them to this site. */
 export const PROFILES = [
 	'https://github.com/brodbeckleon',
 	'https://www.instagram.com/leon.brodbeck/',
 	'https://www.youtube.com/@leon.brodbeck',
-	'https://www.linkedin.com/in/léon-shin-ichi-brodbeck-b71786240/'
+	'https://www.linkedin.com/in/léon-brodbeck-b71786240/'
 ];
 
 export function absoluteUrl(path: string): string {
@@ -32,7 +32,7 @@ export function homeJsonLd(description: string): string {
 		'@type': 'Person',
 		'@id': absoluteUrl('/#person'),
 		name: PERSON_NAME,
-		alternateName: ['Léon Brodbeck', 'Leon Brodbeck', 'Leon Shinichi Brodbeck', "Léon Shin'ichi"],
+		alternateName: 'Leon Brodbeck',
 		givenName: 'Léon',
 		familyName: 'Brodbeck',
 		url: absoluteUrl('/'),
@@ -50,7 +50,7 @@ export function homeJsonLd(description: string): string {
 	const website = {
 		'@type': 'WebSite',
 		name: PERSON_NAME,
-		alternateName: 'Léon Brodbeck',
+		alternateName: 'Leon Brodbeck',
 		url: absoluteUrl('/'),
 		author: { '@id': person['@id'] }
 	};

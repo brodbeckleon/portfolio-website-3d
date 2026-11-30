@@ -15,8 +15,8 @@
 		{ name: 'YouTube', handle: '@leon.brodbeck', href: 'https://www.youtube.com/@leon.brodbeck' },
 		{
 			name: 'LinkedIn',
-			handle: 'Léon Shin’ichi Brodbeck',
-			href: 'https://www.linkedin.com/in/léon-shin-ichi-brodbeck-b71786240/'
+			handle: 'Léon Brodbeck',
+			href: 'https://www.linkedin.com/in/léon-brodbeck-b71786240/'
 		},
 		{ name: 'GitHub', handle: 'brodbeckleon', href: 'https://www.github.com/brodbeckleon' }
 	];
@@ -100,7 +100,7 @@
 			<CircleLink label={m.back_to_desk()} href={resolve('/')} />
 			<p class="photo-contact__copyright" data-ink {@attach ink({ spread: 30 })}>
 				© {YEAR}
-				{m.leon_shinichi()}
+				{m.leon_brodbeck()}
 			</p>
 		</footer>
 	</div>

@@ -461,7 +461,7 @@
 
 		// Welcome text
 		const welcomeTextString =
-			m.welcome_message_1({ name: m.leon_shinichi() }) +
+			m.welcome_message_1({ name: m.leon_brodbeck() }) +
 			'\n' +
 			m.welcome_message_2({ place: m.zurich_switzerland() }) +
 			'\n' +
@@ -1875,7 +1875,7 @@
 			}
 			if (welcomeTextMesh) {
 				const welcomeTextString =
-					m.welcome_message_1({ name: m.leon_shinichi() }) +
+					m.welcome_message_1({ name: m.leon_brodbeck() }) +
 					'\n' +
 					m.welcome_message_2({ place: m.zurich_switzerland() }) +
 					'\n' +
