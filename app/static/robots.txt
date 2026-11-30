@@ -1,5 +1,0 @@
-# allow crawling everything by default
-User-agent: *
-Disallow:
-
-Sitemap: https://brodbeck-leon-shinichi.vercel.app/sitemap.xml

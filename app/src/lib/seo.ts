@@ -1,11 +1,23 @@
+import * as publicEnv from '$env/static/public';
+
 /**
  * Search engines only ever see the site in the base language: the locale
  * lives in a cookie, and crawlers come without one. So every URL has one
- * canonical form, and the absolute links in the head, the sitemap and the
- * structured data are all built from this origin. Change it here once the
- * site moves to its own domain.
+ * canonical form, and the absolute links in the head, the sitemap, robots.txt
+ * and the structured data are all built from this origin.
+ *
+ * Set PUBLIC_SITE_URL at build time to override it; it is read statically, so
+ * it is inlined into the build. Without it, the production domain is used.
+ * Paths never end in a slash (SvelteKit's default trailingSlash: 'never'
+ * redirects /it/ to /it), so canonical URLs carry none, except for the root.
  */
-export const SITE_URL = 'https://brodbeck-leon-shinichi.vercel.app';
+const DEFAULT_SITE_URL = 'https://www.leonbrodbeck.com';
+
+// A namespace import, because $env/static/public has no export at all for a
+// variable that is not set, and a named import of it would fail the build.
+const envSiteUrl = (publicEnv as Record<string, string | undefined>).PUBLIC_SITE_URL?.trim();
+
+export const SITE_URL = new URL(envSiteUrl || DEFAULT_SITE_URL).origin;
 
 /** The full name, as the wordmark shows it. */
 export const PERSON_NAME = 'Léon Brodbeck';
