@@ -49,7 +49,7 @@
 	     is the same welcome and the same two ways in, as plain HTML: hidden
 	     until a link inside it takes keyboard focus. -->
 	<section class="scene-text">
-		{#each [m.welcome_message_1( { name: m.leon_shinichi() } ), m.welcome_message_2( { place: m.zurich_switzerland() } ), m.welcome_message_3(), m.welcome_message_4()] as line, index (index)}
+		{#each [m.welcome_message_1( { name: m.leon_brodbeck() } ), m.welcome_message_2( { place: m.zurich_switzerland() } ), m.welcome_message_3(), m.welcome_message_4()] as line, index (index)}
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -- our own message files -->
 			<p>{@html line.replace(/\n/g, ' ')}</p>
 		{/each}

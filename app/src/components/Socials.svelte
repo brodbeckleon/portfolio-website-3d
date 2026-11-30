@@ -48,7 +48,7 @@
 		},
 		{
 			icon: Linkedin,
-			href: 'https://www.linkedin.com/in/léon-shin-ichi-brodbeck-b71786240/',
+			href: 'https://www.linkedin.com/in/léon-brodbeck-b71786240/',
 			text: 'Linkedin',
 			aeroIcon: frutigerAeroIcons.linkedin
 		}

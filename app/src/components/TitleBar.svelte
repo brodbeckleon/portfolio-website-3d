@@ -47,7 +47,7 @@
 					href={resolve('/')}
 					aria-label={m.return_to_homepage()}
 				>
-					{m.leon_shinichi()}
+					{m.leon_brodbeck()}
 				</a>
 			</h1>
 			<div class="title-bar_right" class:flush={compact}>
@@ -78,7 +78,7 @@
 					href={resolve('/')}
 					aria-label={m.return_to_homepage()}
 				>
-					{m.leon_shinichi()}
+					{m.leon_brodbeck()}
 				</a>
 			</h1>
 		</div>
